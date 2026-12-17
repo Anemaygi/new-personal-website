@@ -1,4 +1,5 @@
 import './App.css'
+import { Button } from './components/buttons';
 import {Container, ContainerContent, ContainerTab} from './components/container';
 
 
@@ -16,7 +17,13 @@ function App() {
       <div className="w-full h-50 shrink-0">
         
         <Container>
-          <ContainerContent>oi</ContainerContent>
+          <ContainerContent className="flex justify-center items-center w-full h-full flex-col gap-4">
+            oi
+            <div className="grid grid-cols-2 gap-4">
+              <Button href="https://www.linkedin.com/in/gianemayumi/">LinkedIn</Button>
+              <Button>CV</Button>
+            </div>
+          </ContainerContent>
         </Container>
         
         
@@ -25,10 +32,12 @@ function App() {
       
       <Container className="flex-1 min-h-0 p-2 ">
           <div className="grid grid-cols-3 gap-4 h-full">
-            <Container className="col-span-2 ">
+            <Container className="col-span-2">
+              <ContainerTab>Welcome</ContainerTab>
               <ContainerContent>oi</ContainerContent>
             </Container>
             <Container>
+              <ContainerTab>Welcome</ContainerTab>
               <ContainerContent>oi</ContainerContent>
             </Container>
           </div>

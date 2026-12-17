@@ -1,12 +1,19 @@
 
-const OpenButton = () => {
+import type { ReactNode } from "react";
+
+interface ButtonProps {
+  children: ReactNode;
+  className?: string;
+  href?: string;
+}
+
+const Button = ({children,className = "", href = "#"}: ButtonProps) => {
   return (
-    <div className={`bg-mono-100 h-full w-full shadow-inner `}>
-      
-    </div>
+    <a href={href} target="_blank" className={`bg-mono-100 px-8 py-2 shadow-inner-nob text-center p-1 ${className}`}>
+      {children}
+    </a>
   );
 };
 
 
-
-export {OpenButton};
+export {Button};

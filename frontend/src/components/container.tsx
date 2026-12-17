@@ -8,7 +8,7 @@ interface ContainerProps {
 
 const Container = ({children,className = "",}: ContainerProps) => {
   return (
-    <div className={`bg-mono-100 h-full w-full shadow-inner ${className}`}>
+    <div className={`bg-mono-100 h-full w-full shadow-inner p-1 ${className}`}>
       {children}
     </div>
   );
@@ -16,7 +16,7 @@ const Container = ({children,className = "",}: ContainerProps) => {
 
 const ContainerTab = ({children,className = "",}: ContainerProps) => {
   return (
-    <div className={`flex align-center bg-mono-100  border-b-1 border-black font-w95 font-bold  ${className}`}>
+    <div className={`flex content-center bg-mono-100 p-1  border-b-1 border-black font-w95 font-bold  ${className}`}>
       {children}
     </div>
   );
