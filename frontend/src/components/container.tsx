@@ -14,4 +14,13 @@ const Container = ({children,className = "",}: ContainerProps) => {
   );
 };
 
-export default Container;
+const ContainerTab = ({children,className = "",}: ContainerProps) => {
+  return (
+    <div className={`flex align-center bg-mono-100 pt-1 p-2 border-b-1 border-black  ${className}`}>
+      {children}
+    </div>
+  );
+};
+
+
+export {Container, ContainerTab};
