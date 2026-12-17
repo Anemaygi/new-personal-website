@@ -9,7 +9,7 @@ interface ButtonProps {
 
 const Button = ({children,className = "", href = "#"}: ButtonProps) => {
   return (
-    <a href={href} target="_blank" className={`bg-mono-100 flex justify-center items-center px-8 py-2 shadow-inner-nob text-center p-1 ${className}`}>
+    <a href={href} target="_blank" className={`bg-mono-100 flex justify-center items-center font-w95 px-8 py-2 shadow-inner-nob text-center p-1 ${className}`}>
       {children}
     </a>
   );
