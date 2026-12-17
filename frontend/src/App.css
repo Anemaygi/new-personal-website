@@ -1,11 +1,22 @@
 @import "tailwindcss";
 
+@font-face {
+  font-family: "W95FA";
+  src: url("./assets/fonts/W95FA.woff2") format("woff2");
+  font-weight: normal;
+  font-style: normal;
+  font-display: swap;
+}
+
 @theme {  
   --color-mono-100: #c3c3c3;
   
+  --font-w95: "W95FA", monospace;
+
   --shadow-inner:
     inset -2px -2px 0 0 #262626,
     inset 2px 2px 0 0 #f0f0f0,
     inset -4px -4px 0 0 #7e7e7e,
     inset 4px 4px 0 0 #b1b1b1;
 }
+

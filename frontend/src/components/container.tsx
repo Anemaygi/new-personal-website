@@ -16,7 +16,7 @@ const Container = ({children,className = "",}: ContainerProps) => {
 
 const ContainerTab = ({children,className = "",}: ContainerProps) => {
   return (
-    <div className={`flex align-center bg-mono-100 pt-1 p-2 border-b-1 border-black  ${className}`}>
+    <div className={`flex align-center bg-mono-100 pt-1 p-2 border-b-1 border-black font-w95 font-bold  ${className}`}>
       {children}
     </div>
   );
