@@ -20,8 +20,8 @@ function App() {
           <ContainerContent className="flex justify-center items-center w-full h-full flex-col gap-4">
             oi
             <div className="grid grid-cols-2 gap-4">
-              <Button href="https://www.linkedin.com/in/gianemayumi/">LinkedIn</Button>
-              <Button>CV</Button>
+              <Button href="https://www.linkedin.com/in/gianemayumi/"><div className="underline">L</div>inkedIn</Button>
+              <Button><div className="underline">C</div>V</Button>
             </div>
           </ContainerContent>
         </Container>
