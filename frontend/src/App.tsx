@@ -4,10 +4,11 @@ import {Container, ContainerContent, ContainerTab} from './components/container'
 
 function App() {
   return (
-    <div className="bg-mono-100 w-screen h-screen shadow-inner flex flex-col ">
-      
+    <div className="bg-mono-100 w-screen h-screen shadow-inner flex flex-col">
+      <div className="p-1 pb-0 w-full">
       <div className="w-full bg-black font-w95 pixel-font text-white p-1">
-        Testeee
+        Giane Mayumi Web Space
+      </div>
       </div>
 
       <div className="p-2 flex flex-col w-full h-full">
