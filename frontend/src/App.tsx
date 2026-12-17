@@ -31,8 +31,8 @@ function App() {
       </div>
       
       <Container className="flex-1 min-h-0 p-2 ">
-          <div className="grid grid-cols-3 gap-4 h-full">
-            <Container className="col-span-2">
+          <div className="grid lg:grid-cols-3 gap-4 h-full">
+            <Container className="lg:col-span-2">
               <ContainerTab>Welcome</ContainerTab>
               <ContainerContent>oi</ContainerContent>
             </Container>
