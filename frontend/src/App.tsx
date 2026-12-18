@@ -26,9 +26,9 @@ function App() {
           </div>
 
 
-          <div className="lg:grid lg:grid-cols-3 gap-4 h-full justify-center font-w95 ">
+          <div className="grid grid-cols-1 lg:grid-cols-3 gap-4 h-full justify-center font-w95 ">
 
-            <div className="flex flex-col gap-4">
+            <div className="flex order-1 lg:order-0 flex-col gap-4">
               <div>
                 <Container className="h-10 font-w95">
                   <ContainerTab>✿ Experience summary</ContainerTab>
@@ -62,7 +62,8 @@ function App() {
               </div>
 
             </div>
-            <div>
+
+            <div className="order-0 lg:order-1">
               <div className="flex flex-col gap-4">
                 <Container className="h-10 font-w95">
                   <ContainerTab>♥ Who am I?</ContainerTab>
@@ -99,7 +100,8 @@ function App() {
                 </Container>
               </div>
             </div>
-            <div className="flex flex-col gap-4">
+
+            <div className="order-2 flex flex-col gap-4">
               <div>
                 <Container className="font-w95">
                   <ContainerTab>✭ News</ContainerTab>
