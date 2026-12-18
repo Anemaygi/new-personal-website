@@ -14,7 +14,7 @@ function App() {
 
       <div className="p-2 flex flex-col w-full h-full">
 
-      <div className="w-full h-50 shrink-0">
+      {/* <div className="w-full h-50 shrink-0">
         
         <Container className="bg-contain text-white bg-center bg-[url('/img/rain.gif')]">
           <ContainerContent className="flex justify-center items-center w-full h-full flex-col gap-4">
@@ -29,22 +29,21 @@ function App() {
         
 
       </div>
-      
-      <Container className="flex-1 min-h-0 p-2 ">
+       */}
+      <Container className="flex-1 min-h-0 p-4 bg-[url('/img/rain.gif')]">
           <div className="grid lg:grid-cols-3 gap-4 h-full">
-            <Container className="lg:col-span-2">
+            <Container className="lg:col-span-2 flex-col flex">
               <ContainerTab>Welcome</ContainerTab>
-              <ContainerContent className="font-w95 flex items-center h-full  bg-red-500">
+              <ContainerContent className="font-w95 flex items-center h-full  ">
                 
-                <div className="relative p-2">
-                <div className="bg-[url('/img/me.png')] grayscale rounded-full shadow-lg bg-contain h-60 w-60" />
-                <div className="bg-[url('/img/star.png')]  bg-contain h-10 w-10 absolute bottom-2 left-10 animate-pulse"  />
+                <div className="relative px-2">
+                  <div className="bg-[url('/img/me.png')] grayscale-[70%] rounded-full shadow-lg bg-contain h-60 w-60" />
                 </div>
                 
                 <div className="p-2">
                 <p>Hello!</p>
                 
-                <p>My name is Giane</p>
+                <p>My name is Giane Mayumi &</p>
                 </div>
 
               </ContainerContent>
