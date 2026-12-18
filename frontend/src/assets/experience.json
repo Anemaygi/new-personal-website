@@ -1,0 +1,15 @@
+[
+    {
+        "logo": "/img/logo/mcgill.png",
+        "company": "McGill",
+        "position": "Teaching Assistant (COMP 303)",
+        "date": "2026-2027"
+    },
+    {
+        "logo": "/img/logo/vtex.png",
+        "company": "VTEX",
+        "position": "Software Engineer L1",
+        "date": "2023-2025"
+    }
+]
+
