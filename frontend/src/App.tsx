@@ -16,22 +16,6 @@ function App() {
 
       <div className="p-2 flex flex-col w-full h-full">
 
-        {/* <div className="w-full h-50 shrink-0">
-        
-        <Container className="bg-contain text-white bg-center bg-[url('/img/rain.gif')]">
-          <ContainerContent className="flex justify-center items-center w-full h-full flex-col gap-4">
-            oi
-            <div className="grid grid-cols-2 gap-4 text-black">
-              <Button href="https://www.linkedin.com/in/gianemayumi/"><div className="underline">L</div>inkedIn</Button>
-              <Button><div className="underline">C</div>V</Button>
-            </div>
-          </ContainerContent>
-        </Container>
-        
-        
-
-      </div>
-       */}
         <Container className="bg-[url('/img/rain.gif')] p-10 lg:p-36">
 
           <div className="w-full h-36 shrink-0">
@@ -72,12 +56,14 @@ function App() {
 
 
               <div>
-                <Container className="h-10">oi</Container>
+                <Container className="h-10">
+                  <ContainerTab>♦ Skills</ContainerTab>
+                </Container>
               </div>
 
             </div>
             <div>
-              <div>
+              <div className="flex flex-col gap-4">
                 <Container className="h-10 font-w95">
                   <ContainerTab>♥ Who am I?</ContainerTab>
                   <ContainerContent>
@@ -87,6 +73,28 @@ function App() {
 
                     <p>I hold a Bachelor’s degree in Information Systems from the University of São Paulo 🇧🇷 and a Web Computing Technician diploma from the Federal Institute of São Paulo 🇧🇷.</p>
 
+                  </ContainerContent>
+                </Container>
+
+                <Container className="h-10 font-w95">
+                  <ContainerTab>❥ Contact</ContainerTab>
+                  
+                  <ContainerContent className="flex flex-col gap-3">
+                        Get in contact! You can find me on LinkedIn or Github, but I usually check my email first.
+                    <div className="flex gap-2 items-center w-full">
+                      
+                      <Button href="mailto:ggianemayumi@gmail.com" className="grow">
+                        ggianemayumi@gmail.com
+                      </Button>
+
+                      <Button href='https://www.linkedin.com/in/gianemayumi/'>
+                        <img className="w-6 win95-logo" src="/img/logo/linkedin.png" />
+                      </Button>
+
+                      <Button href='https://github.com/Anemaygi'>
+                        <img className="w-6 win95-logo" src="/img/logo/github.png" />
+                      </Button>
+                    </div>
                   </ContainerContent>
                 </Container>
               </div>
@@ -106,9 +114,6 @@ function App() {
                         </p>
                       ))
                     }
-
-
-
 
                   </ContainerContent>
                 </Container>
