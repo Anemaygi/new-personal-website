@@ -56,7 +56,7 @@ function App() {
                               <img className="w-4 win95-logo" src="/img/logo/vtex.png"/>
                             </span>
                             <span className="font-bold">Company</span>
-                            <span className="italic">Software Engineer L1</span>
+                            <span className="italic text-gray-700">Software Engineer L1</span>
                           </p>
                           <p>2011 - 2024</p>
                         
