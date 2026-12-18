@@ -30,7 +30,7 @@ function App() {
 
       </div>
        */}
-      <Container className="bg-[url('/img/rain.gif')] p-36">
+      <Container className="bg-[url('/img/rain.gif')] p-10 lg:p-36">
           
           <div className="w-full h-36 shrink-0">
           <ContainerContent className="flex justify-center items-center w-full text-white font-w95 h-full flex-col gap-4">
@@ -40,7 +40,7 @@ function App() {
           </div>
           
 
-          <div className="grid grid-cols-3 gap-4 h-full justify-center ">
+          <div className="lg:grid lg:grid-cols-3 gap-4 h-full justify-center ">
 
             <div className="flex flex-col gap-4">
                 <div>
