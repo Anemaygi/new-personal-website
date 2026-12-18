@@ -30,8 +30,41 @@ function App() {
 
       </div>
        */}
-      <Container className="flex-1 min-h-0 p-4 bg-[url('/img/rain.gif')]">
-          <div className="grid lg:grid-cols-3 gap-4 h-full">
+      <Container className="bg-[url('/img/rain.gif')] p-36">
+          
+          <div className="grid grid-cols-3 gap-4 h-full justify-center items-center">
+
+            <div className="flex flex-col gap-4">
+                <div>
+                  <Container className="h-10">
+                    <ContainerTab>Oiii</ContainerTab>
+                    <ContainerContent>
+                      Hii
+                      <div className="grid grid-cols-2 gap-4 text-black">
+                        <Button href="https://www.linkedin.com/in/gianemayumi/"><div className="underline">L</div>inkedIn</Button>
+                        <Button><div className="underline">C</div>V</Button>
+                      </div>
+                    </ContainerContent>
+                  </Container>
+                </div>
+                <div>
+                  <Container className="h-10">oi</Container>
+                </div>
+
+                <div>
+                  <Container className="h-10">oi</Container>
+                </div>
+            </div>
+            <div>
+                <Container className='max-h-fit'>oi</Container>
+            </div>
+            <div>
+                <Container>oi</Container>
+            </div>
+
+          </div>
+          
+          {/* <div className="grid lg:grid-cols-3 gap-4 h-full">
             <Container className="lg:col-span-2 flex-col flex">
               <ContainerTab>Welcome</ContainerTab>
               <ContainerContent className="font-w95 flex items-center h-full  ">
@@ -52,7 +85,7 @@ function App() {
               <ContainerTab>Welcome</ContainerTab>
               <ContainerContent className="font-w95">oi</ContainerContent>
             </Container>
-          </div>
+          </div> */}
         </Container>
 
       </div>
