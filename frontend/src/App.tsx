@@ -106,13 +106,13 @@ function App() {
                 <Container className="font-w95">
                   <ContainerTab>✭ News</ContainerTab>
 
-                  <ContainerContent>
+                  <ContainerContent className="flex max-h-36 overflow-scroll flex-col gap-2">
 
                     {
                       news.map((item) => (
                         <p className="flex gap-2">
-                          <b>{item.date}</b>
-                          <span className="text-gray-700">{item.news}</span>
+                          <b className="w-24 shrink-0">{item.date}</b>
+                          <span className="min-w-0 grow text-gray-700">{item.news}</span>
                         </p>
                       ))
                     }

@@ -1,6 +1,18 @@
 [
     {
-        "date": "Jan 19th 2026",
-        "news": "Test"
+        "date": "Dec 5th 2026",
+        "news": "I started taking notes of things to fill up my news :p"
+    },
+    {
+        "date": "Dec 4th 2026",
+        "news": "I delivered a lightning talk of my research at SERIQ Meeting at McGill"
+    },
+    {
+        "date": "Nov 20th 2026",
+        "news": "Participated on CAN-CWiC 2026"
+    },
+    {
+        "date": "Oct 29th 2026",
+        "news": "I presented a poster of my research at Rentrée SERIQ at UdeM!"
     }
 ]
