@@ -3,6 +3,7 @@ import { Button } from './components/buttons';
 import { Container, ContainerContent, ContainerTab } from './components/container';
 
 import experiences from "./assets/experience.json";
+import news from "./assets/news.json";
 
 function App() {
   return (
@@ -65,10 +66,6 @@ function App() {
 
                     ))}
 
-                    {/* <div className="grid grid-cols-2 gap-4 text-black">
-                        <Button href="https://www.linkedin.com/in/gianemayumi/"><div className="underline">L</div>inkedIn</Button>
-                        <Button><div className="underline">C</div>V</Button>
-                      </div> */}
                   </ContainerContent>
                 </Container>
               </div>
@@ -90,11 +87,6 @@ function App() {
 
                     <p>I hold a Bachelor’s degree in Information Systems from the University of São Paulo 🇧🇷 and a Web Computing Technician diploma from the Federal Institute of São Paulo 🇧🇷.</p>
 
-
-                    {/* <div className="grid grid-cols-2 gap-4 text-black">
-                        <Button href="https://www.linkedin.com/in/gianemayumi/"><div className="underline">L</div>inkedIn</Button>
-                        <Button><div className="underline">C</div>V</Button>
-                      </div> */}
                   </ContainerContent>
                 </Container>
               </div>
@@ -103,21 +95,21 @@ function App() {
               <div>
                 <Container className="font-w95">
                   <ContainerTab>✭ News</ContainerTab>
-                  <ContainerContent>
-                    <p><b>Jan 19th 2026</b> Test</p>
-                    <p><b>Jan 19th 2026</b> Test</p>
-                    <p><b>Jan 19th 2026</b> Test</p>
-                  </ContainerContent>
-                </Container>
-              </div>
 
-              <div>
-                <Container className="font-w95">
-                  <ContainerTab>News</ContainerTab>
                   <ContainerContent>
-                    <p><b>Jan 19th 2026</b> Test</p>
-                    <p><b>Jan 19th 2026</b> Test</p>
-                    <p><b>Jan 19th 2026</b> Test</p>
+
+                    {
+                      news.map((item) => (
+                        <p className="flex gap-2">
+                          <b>{item.date}</b>
+                          <span className="text-gray-700">{item.news}</span>
+                        </p>
+                      ))
+                    }
+
+
+
+
                   </ContainerContent>
                 </Container>
               </div>
