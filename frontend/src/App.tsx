@@ -16,7 +16,7 @@ function App() {
 
       <div className="p-2 flex flex-col w-full h-full">
 
-        <Container className="bg-[url('/img/rain.gif')] p-10 lg:p-36">
+        <Container className="bg-[url('/img/rain.gif')] p-4 md:p10 lg:p-36 ">
 
           <div className="w-full h-36 shrink-0">
             <ContainerContent className="flex justify-center items-center w-full text-white font-w95 h-full flex-col gap-4">
@@ -26,7 +26,7 @@ function App() {
           </div>
 
 
-          <div className="lg:grid font-w95 lg:grid-cols-3 gap-4 h-full justify-center ">
+          <div className="lg:grid lg:grid-cols-3 gap-4 h-full justify-center font-w95 ">
 
             <div className="flex flex-col gap-4">
               <div>
