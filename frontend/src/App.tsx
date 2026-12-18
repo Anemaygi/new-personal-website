@@ -40,26 +40,38 @@ function App() {
           </div>
           
 
-          <div className="lg:grid lg:grid-cols-3 gap-4 h-full justify-center ">
+          <div className="lg:grid font-w95 lg:grid-cols-3 gap-4 h-full justify-center ">
 
             <div className="flex flex-col gap-4">
                 <div>
-                  <Container className="h-10">
-                    <ContainerTab>Oiii</ContainerTab>
+                  <Container className="h-10 font-w95">
+                    <ContainerTab>✿ Experience summary</ContainerTab>
                     <ContainerContent>
-                      Hii
-                      <div className="grid grid-cols-2 gap-4 text-black">
+                      
+                      <div className="flex">
+                        
+
+                          <p className="gap-2 flex grow items-center">
+                            <span>
+                              <img className="w-4 win95-logo" src="/img/logo/vtex.png"/>
+                            </span>
+                            <span className="font-bold">Company</span>
+                            <span className="italic">Software Engineer L1</span>
+                          </p>
+                          <p>2011 - 2024</p>
+                        
+                      </div>
+
+
+                      {/* <div className="grid grid-cols-2 gap-4 text-black">
                         <Button href="https://www.linkedin.com/in/gianemayumi/"><div className="underline">L</div>inkedIn</Button>
                         <Button><div className="underline">C</div>V</Button>
-                      </div>
+                      </div> */}
                     </ContainerContent>
                   </Container>
                 </div>
 
-                <div>
-                  <Container className="h-10">oi</Container>
-                </div>
-
+                
                 <div>
                   <Container className="h-10">oi</Container>
                 </div>
@@ -67,12 +79,45 @@ function App() {
             </div>
             <div>
                 <div>
-                  <Container className="h-10">oi</Container>
+                  <Container className="h-10 font-w95">
+                    <ContainerTab>♥ Who am I?</ContainerTab>
+                    <ContainerContent>
+                      <p className="font-bold">Hi, I am Giane Mayumi! 👋</p><br/>
+
+                      <p>I am currently pursuing a Master’s degree in Computer Science at McGill University 🇨🇦, where I am part of the McGill Software Technology Lab, under the supervision of Professors Jin Guo and Martin Robillard.</p><br/>
+
+                      <p>I hold a Bachelor’s degree in Information Systems from the University of São Paulo 🇧🇷 and a Web Computing Technician diploma from the Federal Institute of São Paulo 🇧🇷.</p>
+
+
+                      {/* <div className="grid grid-cols-2 gap-4 text-black">
+                        <Button href="https://www.linkedin.com/in/gianemayumi/"><div className="underline">L</div>inkedIn</Button>
+                        <Button><div className="underline">C</div>V</Button>
+                      </div> */}
+                    </ContainerContent>
+                  </Container>
                 </div>
             </div>
-            <div>
+            <div className="flex flex-col gap-4">
                 <div>
-                  <Container className="h-10">oi</Container>
+                  <Container className="font-w95">
+                    <ContainerTab>✭ News</ContainerTab>
+                      <ContainerContent>
+                        <p><b>Jan 19th 2026</b> Test</p>
+                        <p><b>Jan 19th 2026</b> Test</p>
+                        <p><b>Jan 19th 2026</b> Test</p>
+                      </ContainerContent>
+                  </Container>
+                </div>
+
+                <div>
+                  <Container className="font-w95">
+                    <ContainerTab>News</ContainerTab>
+                      <ContainerContent>
+                        <p><b>Jan 19th 2026</b> Test</p>
+                        <p><b>Jan 19th 2026</b> Test</p>
+                        <p><b>Jan 19th 2026</b> Test</p>
+                      </ContainerContent>
+                  </Container>
                 </div>
             </div>
 
