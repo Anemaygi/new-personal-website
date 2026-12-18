@@ -111,3 +111,12 @@ code {
   padding: 4px 8px;
   background: var(--code-bg);
 } */
+
+@keyframes hue {
+  from {
+    filter: hue-rotate(0deg);
+  }
+  to {
+    filter: hue-rotate(360deg);
+  }
+}

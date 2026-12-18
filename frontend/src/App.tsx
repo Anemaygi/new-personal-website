@@ -32,7 +32,15 @@ function App() {
        */}
       <Container className="bg-[url('/img/rain.gif')] p-36">
           
-          <div className="grid grid-cols-3 gap-4 h-full justify-center items-center">
+          <div className="w-full h-36 shrink-0">
+          <ContainerContent className="flex justify-center items-center w-full text-white font-w95 h-full flex-col gap-4">
+            <img src="\img\welcome.png" className="w-full h-full animate-[hue_5s_linear_infinite] object-contain"/>
+            
+          </ContainerContent>
+          </div>
+          
+
+          <div className="grid grid-cols-3 gap-4 h-full justify-center ">
 
             <div className="flex flex-col gap-4">
                 <div>
@@ -47,6 +55,7 @@ function App() {
                     </ContainerContent>
                   </Container>
                 </div>
+
                 <div>
                   <Container className="h-10">oi</Container>
                 </div>
@@ -54,12 +63,17 @@ function App() {
                 <div>
                   <Container className="h-10">oi</Container>
                 </div>
+
             </div>
             <div>
-                <Container className='max-h-fit'>oi</Container>
+                <div>
+                  <Container className="h-10">oi</Container>
+                </div>
             </div>
             <div>
-                <Container>oi</Container>
+                <div>
+                  <Container className="h-10">oi</Container>
+                </div>
             </div>
 
           </div>
